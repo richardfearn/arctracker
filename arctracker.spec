@@ -22,8 +22,8 @@ compatible range of microcomputers.
 
 %prep
 %setup -q
-%patch0 -p1
-%patch1 -p1
+%patch -P0 -p1
+%patch -P1 -p1
 
 %build
 %configure --prefix=%{buildroot}%{_prefix}
