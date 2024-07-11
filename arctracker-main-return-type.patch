@@ -1,0 +1,12 @@
+diff -u arctracker-0.2.0/arctracker.c arctracker-0.2.0-main-return-type/arctracker.c
+--- arctracker-0.2.0/arctracker.c	2024-07-11 20:06:18.934057800 +0100
++++ arctracker-0.2.0-main-return-type/arctracker.c	2024-07-11 20:06:30.071129963 +0100
+@@ -19,7 +19,7 @@
+ #include "arctracker.h"
+ #include "config.h"
+ 
+-main(int argc, char *argv[])
++int main(int argc, char *argv[])
+ {
+ 	return_status retcode = SUCCESS;
+ 	program_arguments args;

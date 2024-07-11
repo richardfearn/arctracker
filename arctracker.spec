@@ -1,6 +1,6 @@
 Name:           arctracker
 Version:        0.2.0
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        Plays Tracker and Desktop Tracker files from the Acorn Archimedes
 
 License:        GPLv2+
@@ -14,6 +14,7 @@ BuildRequires:  alsa-lib-devel
 
 Patch0:         arctracker-remove-inline.patch
 Patch1:         arctracker-LDFLAGS-fix.patch
+Patch2:         arctracker-main-return-type.patch
 
 %description
 This program is designed to play modfiles that have been created using the
@@ -24,6 +25,7 @@ compatible range of microcomputers.
 %setup -q
 %patch -P0 -p1
 %patch -P1 -p1
+%patch -P2 -p1
 
 %build
 %configure --prefix=%{buildroot}%{_prefix}
@@ -39,6 +41,9 @@ mkdir -p %{buildroot}%{_bindir}
 %doc COPYING README
 
 %changelog
+* Thu Jul 11 2024 Richard Fearn <richardfearn@gmail.com> - 0.2.0-3
+- Fix compilation on Fedora 40
+
 * Mon Aug 29 2022 Richard Fearn <richardfearn@gmail.com> - 0.2.0-2
 - Fix compilation on Fedora 36
 
