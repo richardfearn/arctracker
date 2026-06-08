@@ -1,0 +1,12 @@
+diff -ur arctracker-0.2.0/arctracker.h arctracker-0.2.0-pcm-device/arctracker.h
+--- arctracker-0.2.0/arctracker.h	2005-05-26 18:43:30.000000000 +0100
++++ arctracker-0.2.0-pcm-device/arctracker.h	2026-06-08 17:31:56.841738852 +0100
+@@ -67,7 +67,7 @@
+ #define MAX_NOTES 36
+ #define DEFAULT_SAMPLERATE 44100
+ #define DEVICE_NAME "/dev/dsp"
+-#define PCM_DEVICE "plughw:0,0"
++#define PCM_DEVICE "default"
+ #define BUF_SIZE 4096
+ 
+ #define ARG_PIANOLA "--pianola"
